@@ -355,6 +355,10 @@ class ReplayInput(Intake):
         alias='附注',
         default=None,
     )
+    field_8: str | None = Field(
+        alias='节点名称',
+        default=None,
+    )
 
 
 class CursorInput(Intake):
